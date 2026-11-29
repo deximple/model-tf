@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-11-25",
+ "date": "2026-11-29",
  "factsDate": "2026-11-25",
  "axis": [
   "simpleCoding",
@@ -1037,8 +1037,8 @@
     {
      "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-24",
-     "note": "Vals AI Index 66.3%"
+     "checkedAt": "2026-11-29",
+     "note": "Vals AI Index 66.4%"
     },
     {
      "kind": "benchmark",
