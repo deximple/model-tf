@@ -1,7 +1,7 @@
 {
  "version": 1,
- "date": "2026-11-29",
- "factsDate": "2026-11-25",
+ "date": "2026-12-01",
+ "factsDate": "2026-12-01",
  "axis": [
   "simpleCoding",
   "reasoning"
@@ -12,20 +12,20 @@
    "effort": "default",
    "tier": "low",
    "rank": {
-    "simpleCoding": 32,
+    "simpleCoding": 33,
     "reasoning": 48
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Terminal-Bench accuracy 26.97% (Claude Code)"
     },
     {
      "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-24",
+     "checkedAt": "2026-12-01",
      "note": "Vals AI Index 57.5%"
     }
    ]
@@ -35,20 +35,20 @@
    "effort": "default",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 20,
+    "simpleCoding": 21,
     "reasoning": 19
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 42.8, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 37.5"
     },
     {
      "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-24",
+     "checkedAt": "2026-12-01",
      "note": "Vals AI Index 61.7%"
     }
    ]
@@ -67,12 +67,6 @@
      "source": "https://artificialanalysis.ai/leaderboards/models",
      "checkedAt": "2026-11-25",
      "note": "Artificial Analysis Intelligence Index 61.9, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 54.4"
-    },
-    {
-     "kind": "benchmark",
-     "source": "https://scale.com/leaderboard",
-     "checkedAt": "2026-11-21",
-     "note": "Scale SEAL: HLE Diamond 72.4"
     }
    ]
   },
@@ -113,12 +107,6 @@
      "source": "https://www.vals.ai/benchmarks/vals_index",
      "checkedAt": "2026-11-24",
      "note": "Vals AI Index 70.1%"
-    },
-    {
-     "kind": "benchmark",
-     "source": "https://scale.com/leaderboard",
-     "checkedAt": "2026-11-21",
-     "note": "Scale SEAL: Humanity's Sixth Sense 59.5"
     }
    ]
   },
@@ -161,14 +149,14 @@
    "effort": "high",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 39,
-    "reasoning": 35
+    "simpleCoding": 40,
+    "reasoning": 36
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 30, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 22.5"
     }
    ]
@@ -178,14 +166,14 @@
    "effort": "low",
    "tier": "low",
    "rank": {
-    "simpleCoding": 58,
+    "simpleCoding": 59,
     "reasoning": 53
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 18.6, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 10.3"
     }
    ]
@@ -195,26 +183,26 @@
    "effort": "max",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 21,
-    "reasoning": 23
+    "simpleCoding": 22,
+    "reasoning": 24
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 36.5, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 33.9"
     },
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Terminal-Bench accuracy 40% (Claude Code)"
     },
     {
      "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-24",
+     "checkedAt": "2026-12-01",
      "note": "Vals AI Index 57%"
     }
    ]
@@ -241,14 +229,14 @@
    "effort": "xhigh",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 30,
-    "reasoning": 27
+    "simpleCoding": 31,
+    "reasoning": 28
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 34.6, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 29.6"
     }
    ]
@@ -275,14 +263,14 @@
    "effort": "low",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 35,
-    "reasoning": 26
+    "simpleCoding": 36,
+    "reasoning": 27
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 34.8, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 23.6"
     }
    ]
@@ -355,14 +343,14 @@
    "effort": "high",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 25,
+    "simpleCoding": 26,
     "reasoning": 21
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 41.5, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 34.7"
     }
    ]
@@ -419,13 +407,13 @@
    "tier": "mid",
    "rank": {
     "simpleCoding": 41,
-    "reasoning": 33
+    "reasoning": 34
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 30.9, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 20.4"
     }
    ]
@@ -452,14 +440,14 @@
    "effort": "high",
    "tier": "low",
    "rank": {
-    "simpleCoding": 56,
+    "simpleCoding": 57,
     "reasoning": 50
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 20.8, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 11.4"
     }
    ]
@@ -469,26 +457,26 @@
    "effort": "max",
    "tier": "low",
    "rank": {
-    "simpleCoding": 57,
+    "simpleCoding": 58,
     "reasoning": 46
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 23.1, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 15.6"
     },
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Terminal-Bench accuracy 6.67% (Claude Code)"
     },
     {
      "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-24",
+     "checkedAt": "2026-12-01",
      "note": "Vals AI Index 50.8%"
     }
    ]
@@ -498,14 +486,14 @@
    "effort": "none",
    "tier": "low",
    "rank": {
-    "simpleCoding": 62,
+    "simpleCoding": 63,
     "reasoning": 60
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 12.6, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 5.9"
     }
    ]
@@ -515,14 +503,14 @@
    "effort": "high",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 38,
-    "reasoning": 39
+    "simpleCoding": 39,
+    "reasoning": 40
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 28.7, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 22.8"
     }
    ]
@@ -532,26 +520,26 @@
    "effort": "max",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 25,
-    "reasoning": 29
+    "simpleCoding": 26,
+    "reasoning": 30
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 32.4, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 31"
     },
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Terminal-Bench accuracy 38.48% (Claude Code)"
     },
     {
      "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Vals AI Index 59.7%"
     }
    ]
@@ -561,14 +549,14 @@
    "effort": "none",
    "tier": "low",
    "rank": {
-    "simpleCoding": 60,
+    "simpleCoding": 61,
     "reasoning": 54
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 18.5, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 7.6"
     }
    ]
@@ -578,14 +566,14 @@
    "effort": "default",
    "tier": "low",
    "rank": {
-    "simpleCoding": 63,
+    "simpleCoding": 64,
     "reasoning": 62
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 11.7, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 3.5"
     }
    ]
@@ -647,14 +635,14 @@
    "effort": "medium",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 18,
+    "simpleCoding": 19,
     "reasoning": 16
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 47.7, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 40"
     }
    ]
@@ -681,20 +669,20 @@
    "effort": "default",
    "tier": "low",
    "rank": {
-    "simpleCoding": 59,
+    "simpleCoding": 60,
     "reasoning": 52
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 19, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 12.5"
     },
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Terminal-Bench accuracy 7.58% (mini-swe-agent)"
     }
    ]
@@ -704,20 +692,20 @@
    "effort": "default",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 36,
-    "reasoning": 38
+    "simpleCoding": 37,
+    "reasoning": 39
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 29.1, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 23.3"
     },
     {
      "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Vals AI Index 51.8%"
     }
    ]
@@ -727,20 +715,20 @@
    "effort": "default",
    "tier": "low",
    "rank": {
-    "simpleCoding": 37,
+    "simpleCoding": 38,
     "reasoning": 51
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Terminal-Bench accuracy 23.03% (Claude Code)"
     },
     {
      "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-24",
+     "checkedAt": "2026-12-01",
      "note": "Vals AI Index 51%"
     }
    ]
@@ -796,14 +784,14 @@
    "effort": "high",
    "tier": "low",
    "rank": {
-    "simpleCoding": 55,
+    "simpleCoding": 56,
     "reasoning": 49
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 21.5, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 11.6"
     }
    ]
@@ -813,14 +801,14 @@
    "effort": "low",
    "tier": "low",
    "rank": {
-    "simpleCoding": 65,
-    "reasoning": 64
+    "simpleCoding": 66,
+    "reasoning": 65
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 9.7, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 1.1"
     }
    ]
@@ -859,14 +847,14 @@
    "effort": "medium",
    "tier": "low",
    "rank": {
-    "simpleCoding": 60,
+    "simpleCoding": 61,
     "reasoning": 54
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 18.5, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 7.6"
     }
    ]
@@ -876,14 +864,14 @@
    "effort": "none",
    "tier": "low",
    "rank": {
-    "simpleCoding": 64,
-    "reasoning": 65
+    "simpleCoding": 65,
+    "reasoning": 66
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 9.4, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 1.5"
     }
    ]
@@ -910,14 +898,14 @@
    "effort": "high",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 19,
+    "simpleCoding": 20,
     "reasoning": 20
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 42.5, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 39.7"
     }
    ]
@@ -928,13 +916,13 @@
    "tier": "mid",
    "rank": {
     "simpleCoding": 42,
-    "reasoning": 37
+    "reasoning": 38
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 29.4, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 19.8"
     }
    ]
@@ -973,14 +961,14 @@
    "effort": "medium",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 27,
-    "reasoning": 22
+    "simpleCoding": 28,
+    "reasoning": 23
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 38.1, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 33.4"
     }
    ]
@@ -990,14 +978,14 @@
    "effort": "none",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 29,
-    "reasoning": 34
+    "simpleCoding": 30,
+    "reasoning": 35
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 30.5, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 30.1"
     }
    ]
@@ -1039,12 +1027,6 @@
      "source": "https://www.vals.ai/benchmarks/vals_index",
      "checkedAt": "2026-11-29",
      "note": "Vals AI Index 66.4%"
-    },
-    {
-     "kind": "benchmark",
-     "source": "https://scale.com/leaderboard",
-     "checkedAt": "2026-11-20",
-     "note": "Scale SEAL: Humanity's Sixth Sense 63.2, HLE Diamond 66.9"
     }
    ]
   },
@@ -1068,35 +1050,23 @@
      "source": "https://www.vals.ai/benchmarks/vals_index",
      "checkedAt": "2026-11-24",
      "note": "Vals AI Index 65.1%"
-    },
-    {
-     "kind": "benchmark",
-     "source": "https://scale.com/leaderboard",
-     "checkedAt": "2026-11-20",
-     "note": "Scale SEAL: Humanity's Sixth Sense 56.8, HLE Diamond 56.5"
     }
    ]
   },
   {
-   "key": "stepfun/step-5-preview",
+   "key": "stepfun/step-5",
    "effort": "default",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 39,
-    "reasoning": 40
+    "simpleCoding": 18,
+    "reasoning": 22
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
-     "note": "Artificial Analysis Intelligence Index 28.5, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 22.5"
-    },
-    {
-     "kind": "benchmark",
-     "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-25",
-     "note": "Vals AI Index 53.1%"
+     "checkedAt": "2026-12-01",
+     "note": "Artificial Analysis Intelligence Index 40.4 (composite; axis ranks provisional)"
     }
    ]
   },
@@ -1105,27 +1075,50 @@
    "effort": "default",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 24,
-    "reasoning": 27
+    "simpleCoding": 25,
+    "reasoning": 28
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 34.6, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 34.3"
     },
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Terminal-Bench accuracy 37.88% (Claude Code)"
     },
     {
      "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Vals AI Index 57.9%"
+    }
+   ]
+  },
+  {
+   "key": "tencent/hy4-flash",
+   "effort": "default",
+   "tier": "low",
+   "rank": {
+    "simpleCoding": 55,
+    "reasoning": 64
+   },
+   "evidence": [
+    {
+     "kind": "benchmark",
+     "source": "https://www.tbench.ai/leaderboard",
+     "checkedAt": "2026-12-01",
+     "note": "Terminal-Bench accuracy 11.82% (mini-swe-agent)"
+    },
+    {
+     "kind": "benchmark",
+     "source": "https://www.vals.ai/benchmarks/vals_index",
+     "checkedAt": "2026-12-01",
+     "note": "Vals AI Index 49.2%"
     }
    ]
   },
@@ -1191,14 +1184,14 @@
    "effort": "high",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 33,
-    "reasoning": 25
+    "simpleCoding": 34,
+    "reasoning": 26
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 35.2, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 26.1"
     }
    ]
@@ -1209,13 +1202,13 @@
    "tier": "mid",
    "rank": {
     "simpleCoding": 46,
-    "reasoning": 32
+    "reasoning": 33
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 31.1, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 19"
     }
    ]
@@ -1225,26 +1218,26 @@
    "effort": "xhigh",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 28,
-    "reasoning": 24
+    "simpleCoding": 29,
+    "reasoning": 25
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 35.4, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 27.3"
     },
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Terminal-Bench accuracy 38.79% (Grok Build)"
     },
     {
      "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Vals AI Index 56.5%"
     }
    ]
@@ -1283,26 +1276,26 @@
    "effort": "default",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 31,
-    "reasoning": 36
+    "simpleCoding": 32,
+    "reasoning": 37
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 29.9, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 29.4"
     },
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Terminal-Bench accuracy 26.97% (mini-swe-agent)"
     },
     {
      "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Vals AI Index 55.3%"
     }
    ]
@@ -1312,14 +1305,14 @@
    "effort": "low",
    "tier": "low",
    "rank": {
-    "simpleCoding": 34,
+    "simpleCoding": 35,
     "reasoning": 46
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-18",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 23.1, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 23.8"
     }
    ]
@@ -1329,26 +1322,26 @@
    "effort": "max",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 23,
-    "reasoning": 30
+    "simpleCoding": 24,
+    "reasoning": 31
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Artificial Analysis Intelligence Index 31.6, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 31.8"
     },
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Terminal-Bench accuracy 41.21% (Claude Code)"
     },
     {
      "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Vals AI Index 58.4%"
     }
    ]
@@ -1358,20 +1351,20 @@
    "effort": "default",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 22,
-    "reasoning": 31
+    "simpleCoding": 23,
+    "reasoning": 32
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Terminal-Bench accuracy 36.97% (Claude Code)"
     },
     {
      "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-11-25",
+     "checkedAt": "2026-12-01",
      "note": "Vals AI Index 49.5%"
     }
    ]

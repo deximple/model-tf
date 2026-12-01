@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-11-25",
+ "date": "2026-12-01",
  "models": [
   {
    "vendorId": "alibaba",
@@ -1484,62 +1484,6 @@
   },
   {
    "vendorId": "moonshotai",
-   "model": "kimi-k2.7-code",
-   "name": "Kimi K2.7 Code",
-   "efforts": [],
-   "values": [
-    {
-     "id": "moonshotai/kimi-k2.7-code/cachedReadPricePerMTok",
-     "code": "cachedReadPricePerMTok",
-     "number": 0.19,
-     "text": null,
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "moonshotai/kimi-k2.7-code/inputPricePerMTok",
-     "code": "inputPricePerMTok",
-     "number": 0.95,
-     "text": null,
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "moonshotai/kimi-k2.7-code/monthlyLimitUSD/go",
-     "code": "monthlyLimitUSD",
-     "number": 60,
-     "text": "go",
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "moonshotai/kimi-k2.7-code/monthlyLimitUSD/go-plus",
-     "code": "monthlyLimitUSD",
-     "number": 180,
-     "text": "go-plus",
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "moonshotai/kimi-k2.7-code/monthlyLimitUSD/go-teams",
-     "code": "monthlyLimitUSD",
-     "number": 65,
-     "text": "go-teams",
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "moonshotai/kimi-k2.7-code/outputPricePerMTok",
-     "code": "outputPricePerMTok",
-     "number": 4,
-     "text": null,
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    }
-   ]
-  },
-  {
-   "vendorId": "moonshotai",
    "model": "kimi-k3",
    "name": "Kimi K3",
    "efforts": [],
@@ -2081,38 +2025,6 @@
   },
   {
    "vendorId": "opencode",
-   "model": "hungerg-free",
-   "name": "HungerG Free",
-   "efforts": [],
-   "values": [
-    {
-     "id": "opencode/hungerg-free/cachedReadPricePerMTok",
-     "code": "cachedReadPricePerMTok",
-     "number": 0,
-     "text": null,
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-24"
-    },
-    {
-     "id": "opencode/hungerg-free/inputPricePerMTok",
-     "code": "inputPricePerMTok",
-     "number": 0,
-     "text": null,
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-24"
-    },
-    {
-     "id": "opencode/hungerg-free/outputPricePerMTok",
-     "code": "outputPricePerMTok",
-     "number": 0,
-     "text": null,
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-24"
-    }
-   ]
-  },
-  {
-   "vendorId": "opencode",
    "model": "iceman-contributor-free",
    "name": "Iceman Contributor Free",
    "efforts": [],
@@ -2241,57 +2153,57 @@
   },
   {
    "vendorId": "stepfun",
-   "model": "step-5-preview",
-   "name": "Step 5 Preview",
+   "model": "step-5",
+   "name": "Step 5",
    "efforts": [],
    "values": [
     {
-     "id": "stepfun/step-5-preview/cachedReadPricePerMTok",
+     "id": "stepfun/step-5/cachedReadPricePerMTok",
      "code": "cachedReadPricePerMTok",
      "number": 0.1,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-01"
     },
     {
-     "id": "stepfun/step-5-preview/inputPricePerMTok",
+     "id": "stepfun/step-5/inputPricePerMTok",
      "code": "inputPricePerMTok",
      "number": 1,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-01"
     },
     {
-     "id": "stepfun/step-5-preview/monthlyLimitUSD/go",
+     "id": "stepfun/step-5/monthlyLimitUSD/go",
      "code": "monthlyLimitUSD",
      "number": 15,
      "text": "go",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-01"
     },
     {
-     "id": "stepfun/step-5-preview/monthlyLimitUSD/go-plus",
+     "id": "stepfun/step-5/monthlyLimitUSD/go-plus",
      "code": "monthlyLimitUSD",
      "number": 60,
      "text": "go-plus",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-01"
     },
     {
-     "id": "stepfun/step-5-preview/monthlyLimitUSD/go-teams",
+     "id": "stepfun/step-5/monthlyLimitUSD/go-teams",
      "code": "monthlyLimitUSD",
      "number": 20,
      "text": "go-teams",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-01"
     },
     {
-     "id": "stepfun/step-5-preview/outputPricePerMTok",
+     "id": "stepfun/step-5/outputPricePerMTok",
      "code": "outputPricePerMTok",
      "number": 2.7,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-01"
     }
    ]
   },
@@ -2409,33 +2321,57 @@
   },
   {
    "vendorId": "tencent",
-   "model": "hy4-flash-free",
-   "name": "Hy4 flash Free",
+   "model": "hy4-flash",
+   "name": "Hy4 flash",
    "efforts": [],
    "values": [
     {
-     "id": "tencent/hy4-flash-free/cachedReadPricePerMTok",
+     "id": "tencent/hy4-flash/cachedReadPricePerMTok",
      "code": "cachedReadPricePerMTok",
-     "number": 0,
+     "number": 0.003,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-01"
     },
     {
-     "id": "tencent/hy4-flash-free/inputPricePerMTok",
+     "id": "tencent/hy4-flash/inputPricePerMTok",
      "code": "inputPricePerMTok",
-     "number": 0,
+     "number": 0.07,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-01"
     },
     {
-     "id": "tencent/hy4-flash-free/outputPricePerMTok",
+     "id": "tencent/hy4-flash/monthlyLimitUSD/go",
+     "code": "monthlyLimitUSD",
+     "number": 100,
+     "text": "go",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-01"
+    },
+    {
+     "id": "tencent/hy4-flash/monthlyLimitUSD/go-plus",
+     "code": "monthlyLimitUSD",
+     "number": 200,
+     "text": "go-plus",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-01"
+    },
+    {
+     "id": "tencent/hy4-flash/monthlyLimitUSD/go-teams",
+     "code": "monthlyLimitUSD",
+     "number": 105,
+     "text": "go-teams",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-01"
+    },
+    {
+     "id": "tencent/hy4-flash/outputPricePerMTok",
      "code": "outputPricePerMTok",
-     "number": 0,
+     "number": 0.281,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-01"
     }
    ]
   },
