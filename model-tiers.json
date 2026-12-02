@@ -1,7 +1,7 @@
 {
  "version": 1,
- "date": "2026-12-01",
- "factsDate": "2026-12-01",
+ "date": "2026-12-02",
+ "factsDate": "2026-12-02",
  "axis": [
   "simpleCoding",
   "reasoning"
@@ -35,20 +35,26 @@
    "effort": "default",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 21,
+    "simpleCoding": 18,
     "reasoning": 19
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-12-01",
+     "checkedAt": "2026-12-02",
      "note": "Artificial Analysis Intelligence Index 42.8, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 37.5"
     },
     {
      "kind": "benchmark",
+     "source": "https://www.tbench.ai/leaderboard",
+     "checkedAt": "2026-12-02",
+     "note": "Terminal-Bench accuracy 45.15% (mini-swe-agent)"
+    },
+    {
+     "kind": "benchmark",
      "source": "https://www.vals.ai/benchmarks/vals_index",
-     "checkedAt": "2026-12-01",
+     "checkedAt": "2026-12-02",
      "note": "Vals AI Index 61.7%"
     }
    ]
@@ -635,14 +641,14 @@
    "effort": "medium",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 19,
+    "simpleCoding": 20,
     "reasoning": 16
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-12-01",
+     "checkedAt": "2026-12-02",
      "note": "Artificial Analysis Intelligence Index 47.7, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 40"
     }
    ]
@@ -898,14 +904,14 @@
    "effort": "high",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 20,
+    "simpleCoding": 21,
     "reasoning": 20
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-12-01",
+     "checkedAt": "2026-12-02",
      "note": "Artificial Analysis Intelligence Index 42.5, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 39.7"
     }
    ]
@@ -1058,14 +1064,14 @@
    "effort": "default",
    "tier": "mid",
    "rank": {
-    "simpleCoding": 18,
+    "simpleCoding": 19,
     "reasoning": 22
    },
    "evidence": [
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-12-01",
+     "checkedAt": "2026-12-02",
      "note": "Artificial Analysis Intelligence Index 40.4 (composite; axis ranks provisional)"
     }
    ]

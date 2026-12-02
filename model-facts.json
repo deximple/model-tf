@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "models": [
   {
    "vendorId": "alibaba",
@@ -1029,10 +1029,10 @@
     {
      "id": "google/gemini-4-argon/cachedReadPricePerMTok",
      "code": "cachedReadPricePerMTok",
-     "number": 0.1,
+     "number": 0.2,
      "text": null,
      "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "checkedAt": "2026-12-02"
     },
     {
      "id": "google/gemini-4-argon/contextTokens",
@@ -1053,10 +1053,10 @@
     {
      "id": "google/gemini-4-argon/inputPricePerMTok",
      "code": "inputPricePerMTok",
-     "number": 2,
+     "number": 4,
      "text": null,
      "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "checkedAt": "2026-12-02"
     },
     {
      "id": "google/gemini-4-argon/maxOutputTokens",
@@ -1069,34 +1069,34 @@
     {
      "id": "google/gemini-4-argon/monthlyLimitUSD/go",
      "code": "monthlyLimitUSD",
-     "number": 30,
+     "number": 15,
      "text": "go",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-02"
     },
     {
      "id": "google/gemini-4-argon/monthlyLimitUSD/go-plus",
      "code": "monthlyLimitUSD",
-     "number": 120,
+     "number": 60,
      "text": "go-plus",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-02"
     },
     {
      "id": "google/gemini-4-argon/monthlyLimitUSD/go-teams",
      "code": "monthlyLimitUSD",
-     "number": 35,
+     "number": 20,
      "text": "go-teams",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-02"
     },
     {
      "id": "google/gemini-4-argon/outputPricePerMTok",
      "code": "outputPricePerMTok",
-     "number": 10,
+     "number": 20,
      "text": null,
      "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "checkedAt": "2026-12-02"
     }
    ]
   },
@@ -1993,33 +1993,33 @@
   },
   {
    "vendorId": "opencode",
-   "model": "beam-free",
-   "name": "Beam Free",
+   "model": "beam-contributor",
+   "name": "Beam Contributor",
    "efforts": [],
    "values": [
     {
-     "id": "opencode/beam-free/cachedReadPricePerMTok",
+     "id": "opencode/beam-contributor/cachedReadPricePerMTok",
      "code": "cachedReadPricePerMTok",
      "number": 0,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-02"
     },
     {
-     "id": "opencode/beam-free/inputPricePerMTok",
+     "id": "opencode/beam-contributor/inputPricePerMTok",
      "code": "inputPricePerMTok",
      "number": 0,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-02"
     },
     {
-     "id": "opencode/beam-free/outputPricePerMTok",
+     "id": "opencode/beam-contributor/outputPricePerMTok",
      "code": "outputPricePerMTok",
      "number": 0,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-12-02"
     }
    ]
   },
