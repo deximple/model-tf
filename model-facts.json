@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "models": [
   {
    "vendorId": "alibaba",
@@ -1479,6 +1479,62 @@
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
      "checkedAt": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "vendorId": "minimax",
+   "model": "minimax-m4",
+   "name": "MiniMax M4",
+   "efforts": [],
+   "values": [
+    {
+     "id": "minimax/minimax-m4/cachedReadPricePerMTok",
+     "code": "cachedReadPricePerMTok",
+     "number": 0.05,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-03"
+    },
+    {
+     "id": "minimax/minimax-m4/inputPricePerMTok",
+     "code": "inputPricePerMTok",
+     "number": 0.8,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-03"
+    },
+    {
+     "id": "minimax/minimax-m4/monthlyLimitUSD/go",
+     "code": "monthlyLimitUSD",
+     "number": 15,
+     "text": "go",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-03"
+    },
+    {
+     "id": "minimax/minimax-m4/monthlyLimitUSD/go-plus",
+     "code": "monthlyLimitUSD",
+     "number": 60,
+     "text": "go-plus",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-03"
+    },
+    {
+     "id": "minimax/minimax-m4/monthlyLimitUSD/go-teams",
+     "code": "monthlyLimitUSD",
+     "number": 20,
+     "text": "go-teams",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-03"
+    },
+    {
+     "id": "minimax/minimax-m4/outputPricePerMTok",
+     "code": "outputPricePerMTok",
+     "number": 3.1,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-03"
     }
    ]
   },
@@ -2966,6 +3022,62 @@
      "text": null,
      "source": "https://docs.z.ai/guides/overview/pricing",
      "checkedAt": "2026-11-07"
+    }
+   ]
+  },
+  {
+   "vendorId": "zhipuai",
+   "model": "glm-5.4",
+   "name": "GLM-5.4",
+   "efforts": [],
+   "values": [
+    {
+     "id": "zhipuai/glm-5.4/cachedReadPricePerMTok",
+     "code": "cachedReadPricePerMTok",
+     "number": 0.26,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-03"
+    },
+    {
+     "id": "zhipuai/glm-5.4/inputPricePerMTok",
+     "code": "inputPricePerMTok",
+     "number": 1.4,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-03"
+    },
+    {
+     "id": "zhipuai/glm-5.4/monthlyLimitUSD/go",
+     "code": "monthlyLimitUSD",
+     "number": 15,
+     "text": "go",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-03"
+    },
+    {
+     "id": "zhipuai/glm-5.4/monthlyLimitUSD/go-plus",
+     "code": "monthlyLimitUSD",
+     "number": 60,
+     "text": "go-plus",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-03"
+    },
+    {
+     "id": "zhipuai/glm-5.4/monthlyLimitUSD/go-teams",
+     "code": "monthlyLimitUSD",
+     "number": 20,
+     "text": "go-teams",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-03"
+    },
+    {
+     "id": "zhipuai/glm-5.4/outputPricePerMTok",
+     "code": "outputPricePerMTok",
+     "number": 4.4,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-03"
     }
    ]
   }
