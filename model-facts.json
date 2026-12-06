@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-03",
+ "date": "2026-12-06",
  "models": [
   {
    "vendorId": "alibaba",
@@ -2156,6 +2156,38 @@
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
      "checkedAt": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "vendorId": "opencode",
+   "model": "subq-savant-1.4-free",
+   "name": "SubQ Savant 1.4 Free",
+   "efforts": [],
+   "values": [
+    {
+     "id": "opencode/subq-savant-1.4-free/cachedReadPricePerMTok",
+     "code": "cachedReadPricePerMTok",
+     "number": 0,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-06"
+    },
+    {
+     "id": "opencode/subq-savant-1.4-free/inputPricePerMTok",
+     "code": "inputPricePerMTok",
+     "number": 0,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-06"
+    },
+    {
+     "id": "opencode/subq-savant-1.4-free/outputPricePerMTok",
+     "code": "outputPricePerMTok",
+     "number": 0,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-06"
     }
    ]
   },
