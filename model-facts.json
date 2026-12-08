@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-06",
+ "date": "2026-12-08",
  "models": [
   {
    "vendorId": "alibaba",
@@ -2264,26 +2264,26 @@
     {
      "id": "stepfun/step-5/monthlyLimitUSD/go",
      "code": "monthlyLimitUSD",
-     "number": 15,
+     "number": 60,
      "text": "go",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-08"
     },
     {
      "id": "stepfun/step-5/monthlyLimitUSD/go-plus",
      "code": "monthlyLimitUSD",
-     "number": 60,
+     "number": 180,
      "text": "go-plus",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-08"
     },
     {
      "id": "stepfun/step-5/monthlyLimitUSD/go-teams",
      "code": "monthlyLimitUSD",
-     "number": 20,
+     "number": 65,
      "text": "go-teams",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-01"
+     "checkedAt": "2026-12-08"
     },
     {
      "id": "stepfun/step-5/outputPricePerMTok",
@@ -2292,62 +2292,6 @@
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
      "checkedAt": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "vendorId": "tencent",
-   "model": "hy3",
-   "name": "Hy3",
-   "efforts": [],
-   "values": [
-    {
-     "id": "tencent/hy3/cachedReadPricePerMTok",
-     "code": "cachedReadPricePerMTok",
-     "number": 0.035,
-     "text": null,
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "tencent/hy3/inputPricePerMTok",
-     "code": "inputPricePerMTok",
-     "number": 0.14,
-     "text": null,
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "tencent/hy3/monthlyLimitUSD/go",
-     "code": "monthlyLimitUSD",
-     "number": 60,
-     "text": "go",
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "tencent/hy3/monthlyLimitUSD/go-plus",
-     "code": "monthlyLimitUSD",
-     "number": 240,
-     "text": "go-plus",
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "tencent/hy3/monthlyLimitUSD/go-teams",
-     "code": "monthlyLimitUSD",
-     "number": 65,
-     "text": "go-teams",
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "tencent/hy3/outputPricePerMTok",
-     "code": "outputPricePerMTok",
-     "number": 0.58,
-     "text": null,
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
     }
    ]
   },
@@ -2460,62 +2404,6 @@
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
      "checkedAt": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "vendorId": "tencent",
-   "model": "hy4-preview",
-   "name": "Hy4 Preview",
-   "efforts": [],
-   "values": [
-    {
-     "id": "tencent/hy4-preview/cachedReadPricePerMTok",
-     "code": "cachedReadPricePerMTok",
-     "number": 0.042,
-     "text": null,
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "tencent/hy4-preview/inputPricePerMTok",
-     "code": "inputPricePerMTok",
-     "number": 0.834,
-     "text": null,
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "tencent/hy4-preview/monthlyLimitUSD/go",
-     "code": "monthlyLimitUSD",
-     "number": 30,
-     "text": "go",
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "tencent/hy4-preview/monthlyLimitUSD/go-plus",
-     "code": "monthlyLimitUSD",
-     "number": 120,
-     "text": "go-plus",
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "tencent/hy4-preview/monthlyLimitUSD/go-teams",
-     "code": "monthlyLimitUSD",
-     "number": 35,
-     "text": "go-teams",
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
-    },
-    {
-     "id": "tencent/hy4-preview/outputPricePerMTok",
-     "code": "outputPricePerMTok",
-     "number": 2.501,
-     "text": null,
-     "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-11-19"
     }
    ]
   },
