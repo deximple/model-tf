@@ -1,7 +1,7 @@
 {
  "version": 1,
- "date": "2026-12-08",
- "factsDate": "2026-12-08",
+ "date": "2026-12-09",
+ "factsDate": "2026-12-09",
  "axis": [
   "simpleCoding",
   "reasoning"
@@ -1360,6 +1360,12 @@
      "source": "https://www.tbench.ai/leaderboard",
      "checkedAt": "2026-12-08",
      "note": "Terminal-Bench accuracy 44.24% (Claude Code)"
+    },
+    {
+     "kind": "benchmark",
+     "source": "https://www.vals.ai/benchmarks/vals_index",
+     "checkedAt": "2026-12-09",
+     "note": "Vals AI Index 56.2%"
     }
    ]
   }

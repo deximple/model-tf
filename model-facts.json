@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "models": [
   {
    "vendorId": "alibaba",
@@ -1249,6 +1249,38 @@
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
      "checkedAt": "2026-11-23"
+    }
+   ]
+  },
+  {
+   "vendorId": "meta",
+   "model": "muse-ember-1.1-free",
+   "name": "Muse Ember 1.1 Free",
+   "efforts": [],
+   "values": [
+    {
+     "id": "meta/muse-ember-1.1-free/cachedReadPricePerMTok",
+     "code": "cachedReadPricePerMTok",
+     "number": 0,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-09"
+    },
+    {
+     "id": "meta/muse-ember-1.1-free/inputPricePerMTok",
+     "code": "inputPricePerMTok",
+     "number": 0,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-09"
+    },
+    {
+     "id": "meta/muse-ember-1.1-free/outputPricePerMTok",
+     "code": "outputPricePerMTok",
+     "number": 0,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-09"
     }
    ]
   },
