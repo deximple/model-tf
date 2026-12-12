@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-09",
+ "date": "2026-12-12",
  "models": [
   {
    "vendorId": "alibaba",
@@ -1969,62 +1969,6 @@
   },
   {
    "vendorId": "openai",
-   "model": "gpt-6.2-astra",
-   "name": "GPT-6.2 Astra",
-   "efforts": [],
-   "values": [
-    {
-     "id": "openai/gpt-6.2-astra/cachedReadPricePerMTok",
-     "code": "cachedReadPricePerMTok",
-     "number": 0.4,
-     "text": null,
-     "source": "https://developers.openai.com/api/docs/models",
-     "checkedAt": "2026-11-18"
-    },
-    {
-     "id": "openai/gpt-6.2-astra/contextTokens",
-     "code": "contextTokens",
-     "number": 1050000,
-     "text": null,
-     "source": "https://developers.openai.com/api/docs/models",
-     "checkedAt": "2026-11-18"
-    },
-    {
-     "id": "openai/gpt-6.2-astra/inputKinds",
-     "code": "inputKinds",
-     "number": null,
-     "text": "text,image",
-     "source": "https://developers.openai.com/api/docs/models",
-     "checkedAt": "2026-11-18"
-    },
-    {
-     "id": "openai/gpt-6.2-astra/inputPricePerMTok",
-     "code": "inputPricePerMTok",
-     "number": 8,
-     "text": null,
-     "source": "https://developers.openai.com/api/docs/models",
-     "checkedAt": "2026-11-18"
-    },
-    {
-     "id": "openai/gpt-6.2-astra/maxOutputTokens",
-     "code": "maxOutputTokens",
-     "number": 128000,
-     "text": null,
-     "source": "https://developers.openai.com/api/docs/models",
-     "checkedAt": "2026-11-18"
-    },
-    {
-     "id": "openai/gpt-6.2-astra/outputPricePerMTok",
-     "code": "outputPricePerMTok",
-     "number": 40,
-     "text": null,
-     "source": "https://developers.openai.com/api/docs/models",
-     "checkedAt": "2026-11-18"
-    }
-   ]
-  },
-  {
-   "vendorId": "openai",
    "model": "gpt-6.2-sol",
    "name": "GPT-6.2 Sol",
    "efforts": [],
@@ -2076,6 +2020,54 @@
      "text": null,
      "source": "https://developers.openai.com/api/docs/models",
      "checkedAt": "2026-11-18"
+    }
+   ]
+  },
+  {
+   "vendorId": "openai",
+   "model": "gpt-6.3-astra",
+   "name": "GPT-6.3 Astra",
+   "efforts": [],
+   "values": [
+    {
+     "id": "openai/gpt-6.3-astra/cachedReadPricePerMTok",
+     "code": "cachedReadPricePerMTok",
+     "number": 0.4,
+     "text": null,
+     "source": "https://developers.openai.com/api/docs/models",
+     "checkedAt": "2026-12-12"
+    },
+    {
+     "id": "openai/gpt-6.3-astra/contextTokens",
+     "code": "contextTokens",
+     "number": 1050000,
+     "text": null,
+     "source": "https://developers.openai.com/api/docs/models",
+     "checkedAt": "2026-12-12"
+    },
+    {
+     "id": "openai/gpt-6.3-astra/inputPricePerMTok",
+     "code": "inputPricePerMTok",
+     "number": 8,
+     "text": null,
+     "source": "https://developers.openai.com/api/docs/models",
+     "checkedAt": "2026-12-12"
+    },
+    {
+     "id": "openai/gpt-6.3-astra/maxOutputTokens",
+     "code": "maxOutputTokens",
+     "number": 128000,
+     "text": null,
+     "source": "https://developers.openai.com/api/docs/models",
+     "checkedAt": "2026-12-12"
+    },
+    {
+     "id": "openai/gpt-6.3-astra/outputPricePerMTok",
+     "code": "outputPricePerMTok",
+     "number": 40,
+     "text": null,
+     "source": "https://developers.openai.com/api/docs/models",
+     "checkedAt": "2026-12-12"
     }
    ]
   },
