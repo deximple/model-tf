@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-12",
+ "date": "2026-12-15",
  "models": [
   {
    "vendorId": "alibaba",
@@ -674,7 +674,7 @@
   {
    "vendorId": "deepseek",
    "model": "deepseek-v4.1-flash",
-   "name": "DeepSeek V4.1 Flash 1017",
+   "name": "DeepSeek V4.1 Flash 1214",
    "efforts": [
     "none",
     "low",
