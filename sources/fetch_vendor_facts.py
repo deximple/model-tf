@@ -9,8 +9,8 @@ Automated 1st-party and catalog sources:
      - https://developers.openai.com/api/docs/models (+ per-model pages)
      - https://learn.chatgpt.com/docs/models
   3. Google Gemini:
-     - https://ai.google.dev/gemini-api/docs/pricing (.md.txt)
-     - https://ai.google.dev/gemini-api/docs/models/<slug> (.md.txt)
+     - https://aistudio.google.com/docs/pricing (.md)
+     - https://aistudio.google.com/docs/models/<slug> (.md)
   4. xAI Grok:
      - https://docs.x.ai/docs/models (.md)
   5. Z.ai / Zhipu GLM:
@@ -54,9 +54,11 @@ CLAUDE_EFFORT_URL = "https://platform.claude.com/docs/en/build-with-claude/effor
 CLAUDE_EFFORT_MD_URL = "https://platform.claude.com/docs/en/build-with-claude/effort.md"
 OPENAI_MODELS_URL = "https://developers.openai.com/api/docs/models"
 CHATGPT_MODELS_URL = "https://learn.chatgpt.com/docs/models"
-GOOGLE_MODELS_URL = "https://ai.google.dev/gemini-api/docs/models"
-GOOGLE_PRICING_URL = "https://ai.google.dev/gemini-api/docs/pricing"
-GOOGLE_PRICING_MD_URL = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"
+GOOGLE_MODELS_URL = "https://aistudio.google.com/docs/models"
+GOOGLE_MODELS_LEGACY_URL = "https://ai.google.dev/gemini-api/docs/models"
+GOOGLE_PRICING_URL = "https://aistudio.google.com/docs/pricing"
+GOOGLE_PRICING_LEGACY_URL = "https://ai.google.dev/gemini-api/docs/pricing"
+GOOGLE_PRICING_MD_URL = "https://aistudio.google.com/docs/pricing.md"
 XAI_MODELS_URL = "https://docs.x.ai/docs/models"
 XAI_MODELS_MD_URL = "https://docs.x.ai/docs/models.md"
 ZAI_PRICING_URL = "https://docs.z.ai/guides/overview/pricing"
@@ -72,7 +74,9 @@ MANAGED_SOURCES = {
     OPENAI_MODELS_URL,
     CHATGPT_MODELS_URL,
     GOOGLE_MODELS_URL,
+    GOOGLE_MODELS_LEGACY_URL,
     GOOGLE_PRICING_URL,
+    GOOGLE_PRICING_LEGACY_URL,
     XAI_MODELS_URL,
     ZAI_PRICING_URL,
     ZAI_GLM53_URL,
@@ -566,30 +570,46 @@ def parse_google_docs(
     """Parse Google Gemini model pricing and token limits from official Markdown docs."""
     pricing_by_slug: dict[str, dict[str, Any]] = {}
     for m in re.finditer(
-        r"##\s+([^\n{]+)\{%[^\n]*id=\"([^\"]+)\"[^\n]*%\}(.*?)(?=\n##\s+|\Z)",
+        r"^##\s+([^\n{]+?)\s*(?:\{%[^\n]*?id=\"([^\"]+)\"[^\n]*%\}|\{#([^}]+)\})(.*?)(?=^##\s+|\Z)",
         pricing_md,
-        re.S,
+        re.M | re.S,
     ):
-        raw_title, sec_id, body = m.group(1).strip(), m.group(2).strip(), m.group(3)
+        raw_title = m.group(1).strip()
+        sec_id = (m.group(2) or m.group(3)).strip()
+        body = m.group(4)
         codes = re.findall(r"\[`([a-z0-9.-]+)`\]", body[:500])
         slug = codes[0] if codes else sec_id
         if slug not in GOOGLE_TRACKED_SLUGS:
             continue
-        m_in = re.search(
-            r"\*\s+Input price[^\n]*\n\s*\*\s+[^\n]+\n\s*\*\s+\$([0-9.]+)", body
-        )
-        m_out = re.search(
-            r"\*\s+Output price[^\n]*\n\s*\*\s+[^\n]+\n\s*\*\s+\$([0-9.]+)", body
-        )
-        m_cache = re.search(
-            r"\*\s+Context caching price[^\n]*\n\s*\*\s+[^\n]+\n\s*\*\s+\$([0-9.]+)",
-            body,
-        )
+
+        def table_price(label: str) -> int | float | None:
+            for table in re.findall(r"<table[^>]*>(.*?)</table>", body, re.S):
+                for row in _parse_html_table(table):
+                    if row and row[0].lower().startswith(label):
+                        price = re.search(r"\$([0-9]+(?:\.[0-9]+)?)", row[-1])
+                        if price:
+                            return _clean_num(float(price.group(1)))
+            return None
+
+        def legacy_price(label: str) -> int | float | None:
+            match = re.search(
+                rf"\*\s+{label}[^\n]*\n\s*\*\s+[^\n]+\n\s*\*\s+\$([0-9.]+)",
+                body,
+            )
+            return _clean_num(float(match.group(1))) if match else None
+
+        input_price = table_price("input price")
+        output_price = table_price("output price")
+        cached_read_price = table_price("context caching price")
         pricing_by_slug[slug] = {
             "name": re.sub(r"\s+Preview$", " Preview", raw_title).strip(),
-            "input": _clean_num(float(m_in.group(1))) if m_in else None,
-            "output": _clean_num(float(m_out.group(1))) if m_out else None,
-            "cachedRead": _clean_num(float(m_cache.group(1))) if m_cache else None,
+            "input": input_price if input_price is not None else legacy_price("Input price"),
+            "output": output_price if output_price is not None else legacy_price("Output price"),
+            "cachedRead": (
+                cached_read_price
+                if cached_read_price is not None
+                else legacy_price("Context caching price")
+            ),
         }
 
     models: list[dict[str, Any]] = []
@@ -1193,7 +1213,7 @@ def collect_openai(today: str) -> list[dict[str, Any]]:
 def collect_google(today: str) -> list[dict[str, Any]]:
     pricing_md = fetch_url(GOOGLE_PRICING_MD_URL)
     model_mds = {
-        slug: fetch_url(f"{GOOGLE_MODELS_URL}/{slug}.md.txt")
+        slug: fetch_url(f"{GOOGLE_MODELS_URL}/{slug}.md")
         for slug in GOOGLE_TRACKED_SLUGS
     }
     return parse_google_docs(pricing_md, model_mds, today)
@@ -1215,7 +1235,16 @@ def collect_opencode_go(today: str) -> list[dict[str, Any]]:
 VENDOR_COLLECTORS: list[tuple[str, set[str], Callable[[str], list[dict[str, Any]]]]] = [
     ("claude", {CLAUDE_OVERVIEW_URL, CLAUDE_EFFORT_URL}, collect_claude),
     ("openai", {OPENAI_MODELS_URL, CHATGPT_MODELS_URL}, collect_openai),
-    ("google", {GOOGLE_MODELS_URL, GOOGLE_PRICING_URL}, collect_google),
+    (
+        "google",
+        {
+            GOOGLE_MODELS_URL,
+            GOOGLE_MODELS_LEGACY_URL,
+            GOOGLE_PRICING_URL,
+            GOOGLE_PRICING_LEGACY_URL,
+        },
+        collect_google,
+    ),
     ("xai", {XAI_MODELS_URL}, collect_xai),
     ("zai", {ZAI_PRICING_URL, ZAI_GLM53_URL}, collect_zai),
     ("opencode-go", {OPENCODE_GO_URL, OPENCODE_GO_LEGACY_URL}, collect_opencode_go),

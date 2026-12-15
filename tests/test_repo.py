@@ -207,6 +207,56 @@ class FetchVendorFactsTests(unittest.TestCase):
         self.assertEqual(zvals["maxOutputTokens"], 128000)
         self.assertEqual(zvals["inputPricePerMTok"], 1.4)
 
+    def test_parse_google_current_and_legacy_markdown_layouts(self) -> None:
+        pricing_md = (
+            "## Gemini 3.8 Flash {#gemini-3.8-flash}\n"
+            "<table><tr><th>Feature</th><th>Free</th><th>Paid</th></tr>"
+            "<tr><th>Input price</th><td>Free</td>"
+            "<td>$0.75 through 2026; $1.50 starting 2027</td></tr>"
+            "<tr><td>Output price (including thinking tokens)</td><td>Free</td>"
+            "<td>$3.75 through 2026; $7.50 starting 2027</td></tr>"
+            "<tr><td>Context caching price</td><td>Free</td>"
+            "<td>$0.075 through 2026; $0.15 starting 2027</td></tr></table>\n"
+        )
+        model_md = (
+            "# Gemini 3.8 Flash\n"
+            "<table><tr><td>Supported data types</td><td>**Inputs**\n"
+            "Text, Image, Video, Audio, and PDF</td></tr>"
+            "<tr><td>Token limits</td><td>**Input token limit**\n"
+            "1,048,576\n**Output token limit**\n65,536</td></tr></table>"
+        )
+        models = fetch_vf.parse_google_docs(
+            pricing_md, {"gemini-3.8-flash": model_md}, "2026-12-15"
+        )
+        self.assertEqual(len(models), 1)
+        values = {v["code"]: (v["number"], v["text"]) for v in models[0]["values"]}
+        self.assertEqual(models[0]["name"], "Gemini 3.8 Flash")
+        self.assertEqual(values["contextTokens"], (1048576, None))
+        self.assertEqual(values["maxOutputTokens"], (65536, None))
+        self.assertEqual(values["inputKinds"], (None, "text,image,video,audio,pdf"))
+        self.assertEqual(values["inputPricePerMTok"], (0.75, None))
+        self.assertEqual(values["outputPricePerMTok"], (3.75, None))
+        self.assertEqual(values["cachedReadPricePerMTok"], (0.075, None))
+
+        legacy_pricing = (
+            '## Gemini 3.8 Flash{% data-attr="x" id="gemini-3.8-flash" %}\n'
+            "* Input price\n* Free\n* $0.75\n"
+            "* Output price\n* Free\n* $3.75\n"
+            "* Context caching price\n* Free\n* $0.075\n"
+        )
+        legacy_models = fetch_vf.parse_google_docs(
+            legacy_pricing, {"gemini-3.8-flash": model_md}, "2026-12-15"
+        )
+        self.assertEqual(len(legacy_models), 1)
+        legacy_prices = {
+            v["code"]: v["number"] for v in legacy_models[0]["values"]
+        }
+        self.assertEqual(legacy_prices["inputPricePerMTok"], 0.75)
+        self.assertEqual(legacy_prices["outputPricePerMTok"], 3.75)
+        self.assertEqual(legacy_prices["cachedReadPricePerMTok"], 0.075)
+        self.assertIn(fetch_vf.GOOGLE_MODELS_LEGACY_URL, fetch_vf.MANAGED_SOURCES)
+        self.assertIn(fetch_vf.GOOGLE_PRICING_LEGACY_URL, fetch_vf.MANAGED_SOURCES)
+
 
 class FetchArtificialAnalysisTests(unittest.TestCase):
     def test_parse_name_handles_efforts_and_date_tags(self) -> None:
