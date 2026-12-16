@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "models": [
   {
    "vendorId": "alibaba",
@@ -733,6 +733,62 @@
    ]
   },
   {
+   "vendorId": "deepseek",
+   "model": "deepseek-v4.1-flash-fast",
+   "name": "DeepSeek V4.1 Flash 1214 Fast",
+   "efforts": [],
+   "values": [
+    {
+     "id": "deepseek/deepseek-v4.1-flash-fast/cachedReadPricePerMTok",
+     "code": "cachedReadPricePerMTok",
+     "number": 0.006,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash-fast/inputPricePerMTok",
+     "code": "inputPricePerMTok",
+     "number": 0.3,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash-fast/monthlyLimitUSD/go",
+     "code": "monthlyLimitUSD",
+     "number": 20,
+     "text": "go",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash-fast/monthlyLimitUSD/go-plus",
+     "code": "monthlyLimitUSD",
+     "number": 80,
+     "text": "go-plus",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash-fast/monthlyLimitUSD/go-teams",
+     "code": "monthlyLimitUSD",
+     "number": 25,
+     "text": "go-teams",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash-fast/outputPricePerMTok",
+     "code": "outputPricePerMTok",
+     "number": 1.2,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-16"
+    }
+   ]
+  },
+  {
    "vendorId": "google",
    "model": "gemini-3.1-flash-lite",
    "name": "Gemini 3.1 Flash-Lite",
@@ -1254,33 +1310,57 @@
   },
   {
    "vendorId": "meta",
-   "model": "muse-ember-1.1-free",
-   "name": "Muse Ember 1.1 Free",
+   "model": "muse-ember-1.1",
+   "name": "Muse Ember 1.1",
    "efforts": [],
    "values": [
     {
-     "id": "meta/muse-ember-1.1-free/cachedReadPricePerMTok",
+     "id": "meta/muse-ember-1.1/cachedReadPricePerMTok",
      "code": "cachedReadPricePerMTok",
-     "number": 0,
+     "number": 0.002,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-09"
+     "checkedAt": "2026-12-16"
     },
     {
-     "id": "meta/muse-ember-1.1-free/inputPricePerMTok",
+     "id": "meta/muse-ember-1.1/inputPricePerMTok",
      "code": "inputPricePerMTok",
-     "number": 0,
+     "number": 0.07,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-09"
+     "checkedAt": "2026-12-16"
     },
     {
-     "id": "meta/muse-ember-1.1-free/outputPricePerMTok",
+     "id": "meta/muse-ember-1.1/monthlyLimitUSD/go",
+     "code": "monthlyLimitUSD",
+     "number": 60,
+     "text": "go",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "id": "meta/muse-ember-1.1/monthlyLimitUSD/go-plus",
+     "code": "monthlyLimitUSD",
+     "number": 240,
+     "text": "go-plus",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "id": "meta/muse-ember-1.1/monthlyLimitUSD/go-teams",
+     "code": "monthlyLimitUSD",
+     "number": 65,
+     "text": "go-teams",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-16"
+    },
+    {
+     "id": "meta/muse-ember-1.1/outputPricePerMTok",
      "code": "outputPricePerMTok",
-     "number": 0,
+     "number": 0.35,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-09"
+     "checkedAt": "2026-12-16"
     }
    ]
   },
