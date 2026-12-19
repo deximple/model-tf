@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-17",
+ "date": "2026-12-19",
  "models": [
   {
    "vendorId": "alibaba",
@@ -2190,6 +2190,54 @@
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
      "checkedAt": "2026-11-24"
+    }
+   ]
+  },
+  {
+   "vendorId": "opencode",
+   "model": "jev-1.16",
+   "name": "Jev 1.16",
+   "efforts": [],
+   "values": [
+    {
+     "id": "opencode/jev-1.16/inputPricePerMTok",
+     "code": "inputPricePerMTok",
+     "number": 0.021,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-19"
+    },
+    {
+     "id": "opencode/jev-1.16/monthlyLimitUSD/go",
+     "code": "monthlyLimitUSD",
+     "number": 10,
+     "text": "go",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-19"
+    },
+    {
+     "id": "opencode/jev-1.16/monthlyLimitUSD/go-plus",
+     "code": "monthlyLimitUSD",
+     "number": 40,
+     "text": "go-plus",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-19"
+    },
+    {
+     "id": "opencode/jev-1.16/monthlyLimitUSD/go-teams",
+     "code": "monthlyLimitUSD",
+     "number": 15,
+     "text": "go-teams",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-19"
+    },
+    {
+     "id": "opencode/jev-1.16/outputPricePerMTok",
+     "code": "outputPricePerMTok",
+     "number": 0,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-19"
     }
    ]
   },
