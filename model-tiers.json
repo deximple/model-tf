@@ -204,7 +204,7 @@
   {
    "key": "claude/claude-haiku-5-5",
    "effort": "medium",
-   "tier": "mid",
+   "tier": "low",
    "rank": {
     "simpleCoding": 50,
     "reasoning": 47
@@ -238,7 +238,7 @@
   {
    "key": "claude/claude-opus-5-5",
    "effort": "high",
-   "tier": "frontier",
+   "tier": "mid",
    "rank": {
     "simpleCoding": 17,
     "reasoning": 11
@@ -352,7 +352,7 @@
   {
    "key": "claude/claude-sonnet-5-5",
    "effort": "low",
-   "tier": "mid",
+   "tier": "low",
    "rank": {
     "simpleCoding": 52,
     "reasoning": 44
@@ -415,7 +415,7 @@
   {
    "key": "claude/claude-sonnet-5-5",
    "effort": "xhigh",
-   "tier": "frontier",
+   "tier": "mid",
    "rank": {
     "simpleCoding": 16,
     "reasoning": 14
@@ -512,7 +512,7 @@
   {
    "key": "google/gemini-4-argon",
    "effort": "high",
-   "tier": "frontier",
+   "tier": "mid",
    "rank": {
     "simpleCoding": 5,
     "reasoning": 12
@@ -521,7 +521,7 @@
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-12-17",
+     "checkedAt": "2026-12-19",
      "note": "Terminal-Bench accuracy 55.45% (Antigravity CLI)"
     }
    ]
@@ -1094,7 +1094,7 @@
   {
    "key": "xiaomi/mimo-v2.6-flash",
    "effort": "default",
-   "tier": "mid",
+   "tier": "low",
    "rank": {
     "simpleCoding": 49,
     "reasoning": 56
@@ -1103,7 +1103,7 @@
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-12-05",
+     "checkedAt": "2026-12-19",
      "note": "Terminal-Bench accuracy 16.06% (mini-swe-agent)"
     }
    ]
