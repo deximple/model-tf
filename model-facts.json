@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "models": [
   {
    "vendorId": "alibaba",
@@ -456,8 +456,8 @@
   },
   {
    "vendorId": "claude",
-   "model": "claude-opus-5-5",
-   "name": "Claude Opus 5.5",
+   "model": "claude-opus-5-6",
+   "name": "Claude Opus 5.6",
    "efforts": [
     "low",
     "medium",
@@ -467,75 +467,75 @@
    ],
    "values": [
     {
-     "id": "claude/claude-opus-5-5/cachedReadPricePerMTok",
+     "id": "claude/claude-opus-5-6/cachedReadPricePerMTok",
      "code": "cachedReadPricePerMTok",
      "number": 0.2,
      "text": null,
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-07"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-opus-5-5/comparativeLatency",
+     "id": "claude/claude-opus-5-6/comparativeLatency",
      "code": "comparativeLatency",
      "number": null,
      "text": "Moderate",
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-opus-5-5/contextTokens",
+     "id": "claude/claude-opus-5-6/contextTokens",
      "code": "contextTokens",
      "number": 1000000,
      "text": null,
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-opus-5-5/defaultEffort",
+     "id": "claude/claude-opus-5-6/defaultEffort",
      "code": "defaultEffort",
      "number": null,
      "text": "medium",
      "source": "https://platform.claude.com/docs/en/build-with-claude/effort",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-opus-5-5/inputKinds",
+     "id": "claude/claude-opus-5-6/inputKinds",
      "code": "inputKinds",
      "number": null,
      "text": "text,image",
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-opus-5-5/inputPricePerMTok",
+     "id": "claude/claude-opus-5-6/inputPricePerMTok",
      "code": "inputPricePerMTok",
      "number": 4,
      "text": null,
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-opus-5-5/maxOutputTokens",
+     "id": "claude/claude-opus-5-6/maxOutputTokens",
      "code": "maxOutputTokens",
      "number": 128000,
      "text": null,
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-opus-5-5/outputPricePerMTok",
+     "id": "claude/claude-opus-5-6/outputPricePerMTok",
      "code": "outputPricePerMTok",
      "number": 20,
      "text": null,
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     }
    ]
   },
   {
    "vendorId": "claude",
-   "model": "claude-sonnet-5-5",
-   "name": "Claude Sonnet 5.5",
+   "model": "claude-sonnet-5-6",
+   "name": "Claude Sonnet 5.6",
    "efforts": [
     "low",
     "medium",
@@ -545,68 +545,68 @@
    ],
    "values": [
     {
-     "id": "claude/claude-sonnet-5-5/cachedReadPricePerMTok",
+     "id": "claude/claude-sonnet-5-6/cachedReadPricePerMTok",
      "code": "cachedReadPricePerMTok",
-     "number": 0.1,
+     "number": 0.2,
      "text": null,
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-07"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-sonnet-5-5/comparativeLatency",
+     "id": "claude/claude-sonnet-5-6/comparativeLatency",
      "code": "comparativeLatency",
      "number": null,
      "text": "Fast",
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-sonnet-5-5/contextTokens",
+     "id": "claude/claude-sonnet-5-6/contextTokens",
      "code": "contextTokens",
      "number": 1000000,
      "text": null,
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-sonnet-5-5/defaultEffort",
+     "id": "claude/claude-sonnet-5-6/defaultEffort",
      "code": "defaultEffort",
      "number": null,
-     "text": "high",
+     "text": "medium",
      "source": "https://platform.claude.com/docs/en/build-with-claude/effort",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-sonnet-5-5/inputKinds",
+     "id": "claude/claude-sonnet-5-6/inputKinds",
      "code": "inputKinds",
      "number": null,
      "text": "text,image",
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-sonnet-5-5/inputPricePerMTok",
+     "id": "claude/claude-sonnet-5-6/inputPricePerMTok",
      "code": "inputPricePerMTok",
      "number": 2,
      "text": null,
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-sonnet-5-5/maxOutputTokens",
+     "id": "claude/claude-sonnet-5-6/maxOutputTokens",
      "code": "maxOutputTokens",
      "number": 128000,
      "text": null,
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     },
     {
-     "id": "claude/claude-sonnet-5-5/outputPricePerMTok",
+     "id": "claude/claude-sonnet-5-6/outputPricePerMTok",
      "code": "outputPricePerMTok",
      "number": 10,
      "text": null,
      "source": "https://platform.claude.com/docs/en/models/overview",
-     "checkedAt": "2026-11-02"
+     "checkedAt": "2026-12-22"
     }
    ]
   },
@@ -799,48 +799,48 @@
      "code": "cachedReadPricePerMTok",
      "number": 0.025,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.1-flash-lite/contextTokens",
      "code": "contextTokens",
      "number": 1048576,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.1-flash-lite/inputKinds",
      "code": "inputKinds",
      "number": null,
      "text": "text,image,video,audio,pdf",
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.1-flash-lite/inputPricePerMTok",
      "code": "inputPricePerMTok",
      "number": 0.25,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.1-flash-lite/maxOutputTokens",
      "code": "maxOutputTokens",
      "number": 65536,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.1-flash-lite/outputPricePerMTok",
      "code": "outputPricePerMTok",
      "number": 1.5,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     }
    ]
   },
@@ -855,48 +855,48 @@
      "code": "cachedReadPricePerMTok",
      "number": 0.2,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.1-pro-preview/contextTokens",
      "code": "contextTokens",
      "number": 1048576,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.1-pro-preview/inputKinds",
      "code": "inputKinds",
      "number": null,
      "text": "text,image,video,audio,pdf",
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.1-pro-preview/inputPricePerMTok",
      "code": "inputPricePerMTok",
      "number": 2,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.1-pro-preview/maxOutputTokens",
      "code": "maxOutputTokens",
      "number": 65536,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.1-pro-preview/outputPricePerMTok",
      "code": "outputPricePerMTok",
      "number": 12,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     }
    ]
   },
@@ -911,48 +911,48 @@
      "code": "cachedReadPricePerMTok",
      "number": 0.03,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.5-flash-lite/contextTokens",
      "code": "contextTokens",
      "number": 1048576,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.5-flash-lite/inputKinds",
      "code": "inputKinds",
      "number": null,
      "text": "text,image,video,audio,pdf",
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.5-flash-lite/inputPricePerMTok",
      "code": "inputPricePerMTok",
      "number": 0.3,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.5-flash-lite/maxOutputTokens",
      "code": "maxOutputTokens",
      "number": 65536,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.5-flash-lite/outputPricePerMTok",
      "code": "outputPricePerMTok",
      "number": 2.5,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     }
    ]
   },
@@ -967,48 +967,48 @@
      "code": "cachedReadPricePerMTok",
      "number": 0.075,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.6-flash/contextTokens",
      "code": "contextTokens",
      "number": 1048576,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.6-flash/inputKinds",
      "code": "inputKinds",
      "number": null,
      "text": "text,image,video,audio,pdf",
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.6-flash/inputPricePerMTok",
      "code": "inputPricePerMTok",
      "number": 0.75,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.6-flash/maxOutputTokens",
      "code": "maxOutputTokens",
      "number": 65536,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.6-flash/outputPricePerMTok",
      "code": "outputPricePerMTok",
      "number": 3.75,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     }
    ]
   },
@@ -1027,48 +1027,48 @@
      "code": "cachedReadPricePerMTok",
      "number": 0.075,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.8-flash/contextTokens",
      "code": "contextTokens",
      "number": 1048576,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.8-flash/inputKinds",
      "code": "inputKinds",
      "number": null,
      "text": "text,image,video,audio,pdf",
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.8-flash/inputPricePerMTok",
      "code": "inputPricePerMTok",
      "number": 0.75,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.8-flash/maxOutputTokens",
      "code": "maxOutputTokens",
      "number": 65536,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-3.8-flash/outputPricePerMTok",
      "code": "outputPricePerMTok",
      "number": 3.75,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-11-07"
+     "source": "https://aistudio.google.com/docs/pricing",
+     "checkedAt": "2026-12-22"
     }
    ]
   },
@@ -1087,40 +1087,16 @@
      "code": "cachedReadPricePerMTok",
      "number": 0.2,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-12-02"
-    },
-    {
-     "id": "google/gemini-4-argon/contextTokens",
-     "code": "contextTokens",
-     "number": 1048576,
-     "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
-    },
-    {
-     "id": "google/gemini-4-argon/inputKinds",
-     "code": "inputKinds",
-     "number": null,
-     "text": "text,image,video,audio,pdf",
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-4-argon/inputPricePerMTok",
      "code": "inputPricePerMTok",
      "number": 4,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-12-02"
-    },
-    {
-     "id": "google/gemini-4-argon/maxOutputTokens",
-     "code": "maxOutputTokens",
-     "number": 65536,
-     "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/models",
-     "checkedAt": "2026-11-07"
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "google/gemini-4-argon/monthlyLimitUSD/go",
@@ -1151,8 +1127,8 @@
      "code": "outputPricePerMTok",
      "number": 20,
      "text": null,
-     "source": "https://ai.google.dev/gemini-api/docs/pricing",
-     "checkedAt": "2026-12-02"
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-22"
     }
    ]
   },
@@ -2402,26 +2378,26 @@
     {
      "id": "stepfun/step-5/monthlyLimitUSD/go",
      "code": "monthlyLimitUSD",
-     "number": 60,
+     "number": 15,
      "text": "go",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-08"
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "stepfun/step-5/monthlyLimitUSD/go-plus",
      "code": "monthlyLimitUSD",
-     "number": 180,
+     "number": 60,
      "text": "go-plus",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-08"
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "stepfun/step-5/monthlyLimitUSD/go-teams",
      "code": "monthlyLimitUSD",
-     "number": 65,
+     "number": 20,
      "text": "go-teams",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-08"
+     "checkedAt": "2026-12-22"
     },
     {
      "id": "stepfun/step-5/outputPricePerMTok",
