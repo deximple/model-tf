@@ -56,7 +56,7 @@ model-tf/
 1차 모델 제조사 공식 문서를 우선 적용하고, OpenCode Go의 플랜별 월 한도(`monthlyLimitUSD/{go,go-plus,go-teams}`)와 카탈로그 모델을 병합합니다.
 - **Anthropic Claude:** `platform.claude.com/docs/en/models/overview.md`, `build-with-claude/effort.md`
 - **OpenAI / Codex:** `developers.openai.com/api/docs/models` (+ 모델별 상세), `learn.chatgpt.com/docs/models`
-- **Google Gemini:** `ai.google.dev/gemini-api/docs/pricing.md.txt`, `models/<slug>.md.txt`
+- **Google Gemini:** `aistudio.google.com/docs/pricing.md`, `models/<slug>.md`
 - **xAI Grok:** `docs.x.ai/docs/models.md`
 - **Z.ai / Zhipu GLM:** `docs.z.ai/guides/overview/pricing.md`, `guides/llm/glm-5.3.md`
 - **OpenCode Go:** `opencode.ai/docs/go/`
@@ -74,10 +74,10 @@ model-tf/
 - `fetch_vendor_facts.py` → `fetch_artificial_analysis.py` → `scripts/validate.py` → `unittest`(38개) 순서로 검증합니다.
 - **조건부 반영 (`mode=conditional`, 기본값):**
   - 사실 층 변경, 신규 모델 편입, 순위(`rank`) 갱신, **2개 이상 독립 벤치마크 근거가 확인된 티어(`tier`) 변경**은 `main`에 즉시 커밋·푸시됩니다.
-  - 기존 모델의 `tier`가 **단일 출처 근거만으로** 바뀐 경우에는 **그 티어 값만 보류**합니다. 나머지 변경은 모두 `main`에 반영되고, `refresh/model-data` 리뷰 PR에는 보류된 티어 변경만 담깁니다. 리뷰 PR이 열려 있어도 데이터 갱신은 멈추지 않으며, 해당 변경이 사라지거나 확정되면 PR은 자동으로 닫힙니다.
+  - 기존 모델의 `tier`가 **단일 출처 근거만으로** 바뀐 경우에는 **그 티어 값만 보류**합니다. 나머지 변경은 모두 `main`에 반영되고, `refresh/model-data` 리뷰 PR에는 보류된 티어 변경만 담깁니다. 리뷰 PR이 열려 있어도 데이터 갱신은 멈추지 않으며, 해당 변경이 사라지거나 확정되면 PR은 자동으로 닫히고 남은 리뷰 브랜치도 삭제됩니다.
   - `mode=direct`는 전부 `main`에, `mode=pr`은 전부 리뷰 PR에 반영합니다.
 - **소스 장애가 갱신을 멈추지 않습니다:** 모든 요청은 일시 오류(5xx/429/타임아웃)를 백오프로 재시도합니다. 그래도 특정 벤더 문서나 리더보드가 실패하거나 0행으로 파싱되면, 그 소스의 기존 값·근거는 (기존 `checkedAt` 그대로) 유지하고 정상 소스만 갱신합니다.
-- **조용히 실패하지 않습니다:** 단계 실패, 소스 장애, PR 생성 실패가 생기면 `refresh-alert` 라벨 이슈를 하나 열거나 갱신하고, 이후 모든 소스가 정상인 실행에서 자동으로 닫습니다.
+- **조용히 실패하지 않습니다:** 단계 실패, 소스 장애, PR 생성 실패가 생기면 `refresh-alert` 라벨 이슈를 하나 열거나 갱신합니다. 중복으로 열린 알림 이슈는 닫고, 이후 모든 소스가 정상인 실행에서 남은 알림 이슈를 모두 자동으로 닫습니다.
 - **봇 커밋도 CI 검증:** `GITHUB_TOKEN`으로 만든 push/PR은 다른 워크플로를 트리거하지 않으므로, refresh가 직접 `validate.yml`을 `workflow_dispatch`로 실행합니다.
 - **예약 유지:** 공개 저장소는 60일간 활동이 없으면 예약 워크플로가 비활성화됩니다. 세 가지 독립 장치로 막습니다.
   - **45일 `--touch`:** 실시간 재검증 후 `checkedAt`을 갱신합니다.

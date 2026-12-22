@@ -55,9 +55,9 @@ if [ "${PR_OUTCOME:-}" = "failure" ]; then
 fi
 
 gh label create "$label" --color B60205 --description "Automated data refresh needs attention" --force >/dev/null 2>&1 || true
-# Look up the open alert; retry once. If GitHub cannot answer, fail this step
+# Look up every open alert; retry once. If GitHub cannot answer, fail this step
 # rather than guess "none open" and file a duplicate issue.
-lookup() { gh issue list --label "$label" --state open --json number --jq '.[0].number // empty'; }
+lookup() { gh issue list --label "$label" --state open --json number --jq '.[].number'; }
 if ! existing="$(lookup)"; then
   sleep "${ALERT_RETRY_DELAY:-5}"
   if ! existing="$(lookup)"; then
@@ -65,12 +65,24 @@ if ! existing="$(lookup)"; then
     exit 1
   fi
 fi
+# Keep the oldest/first issue as the canonical alert; close any extras so a
+# failed lookup or overlapping runs cannot accumulate refresh-attention issues.
+primary=""
+if [ -n "$existing" ]; then
+  primary="$(printf '%s\n' "$existing" | awk 'NF { print; exit }')"
+fi
+close_issue() {
+  gh issue close "$1" --comment "$2"
+}
 
-# 3. Healthy run: close a lingering alert.
+# 3. Healthy run: close every lingering alert.
 if [ ! -s "$problems" ]; then
   echo "All sources healthy."
   if [ -n "$existing" ]; then
-    gh issue close "$existing" --comment "Recovered: ${RUN_URL:-this run} completed with every source healthy."
+    while IFS= read -r num; do
+      [ -n "$num" ] || continue
+      close_issue "$num" "Recovered: ${RUN_URL:-this run} completed with every source healthy."
+    done <<< "$existing"
   fi
   exit 0
 fi
@@ -102,17 +114,25 @@ body="$work/alert.md"
 emit_issue() {
   if [ -n "${GITHUB_OUTPUT:-}" ]; then echo "issue_number=$1" >> "$GITHUB_OUTPUT"; fi
 }
-if [ -z "$existing" ]; then
+if [ -z "$primary" ]; then
   url="$(gh issue create --title "$title" --label "$label" --body-file "$body")"
   echo "$url"
   emit_issue "${url##*/}"
   exit 0
 fi
-emit_issue "$existing"
-last="$(gh issue view "$existing" --json body,comments \
+emit_issue "$primary"
+if [ -n "$existing" ]; then
+  while IFS= read -r num; do
+    [ -n "$num" ] || continue
+    if [ "$num" != "$primary" ]; then
+      close_issue "$num" "Duplicate refresh-alert issue; tracking continues on #${primary}."
+    fi
+  done <<< "$existing"
+fi
+last="$(gh issue view "$primary" --json body,comments \
   --jq '([.body] + [.comments[].body]) | map(select(test("refresh-alert-fp:"))) | last // ""')"
 if printf '%s' "$last" | grep -q "refresh-alert-fp:${fp}"; then
-  echo "Alert #${existing} already describes these problems; not commenting again."
+  echo "Alert #${primary} already describes these problems; not commenting again."
 else
-  gh issue comment "$existing" --body-file "$body"
+  gh issue comment "$primary" --body-file "$body"
 fi
