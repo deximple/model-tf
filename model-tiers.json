@@ -204,7 +204,7 @@
   {
    "key": "claude/claude-haiku-5-5",
    "effort": "medium",
-   "tier": "mid",
+   "tier": "low",
    "rank": {
     "simpleCoding": 51,
     "reasoning": 47
@@ -213,7 +213,7 @@
     {
      "kind": "benchmark",
      "source": "https://artificialanalysis.ai/leaderboards/models",
-     "checkedAt": "2026-12-19",
+     "checkedAt": "2026-12-22",
      "note": "Artificial Analysis Intelligence Index 22.1, Coding (Terminal-Bench 4.0 + FrontierCode 2.0) 15.6"
     }
    ]
@@ -500,7 +500,7 @@
   {
    "key": "google/gemini-4-argon",
    "effort": "high",
-   "tier": "frontier",
+   "tier": "mid",
    "rank": {
     "simpleCoding": 11,
     "reasoning": 18
@@ -509,7 +509,7 @@
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-12-17",
+     "checkedAt": "2026-12-22",
      "note": "Terminal-Bench accuracy 55.45% (Antigravity CLI)"
     }
    ]
@@ -1076,7 +1076,7 @@
   {
    "key": "xiaomi/mimo-v2.6-flash",
    "effort": "default",
-   "tier": "mid",
+   "tier": "low",
    "rank": {
     "simpleCoding": 50,
     "reasoning": 56
@@ -1085,7 +1085,7 @@
     {
      "kind": "benchmark",
      "source": "https://www.tbench.ai/leaderboard",
-     "checkedAt": "2026-12-05",
+     "checkedAt": "2026-12-22",
      "note": "Terminal-Bench accuracy 16.06% (mini-swe-agent)"
     }
    ]
