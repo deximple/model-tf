@@ -61,28 +61,55 @@ class ValidateTests(unittest.TestCase):
         self.assertTrue(any("Korean" in e for e in errors))
         self.assertTrue(any("recommend" in e for e in errors))
 
+    def _facts_model_with_efforts(self, facts: dict, minimum: int = 2) -> dict:
+        for model in facts["models"]:
+            if len(model.get("efforts") or []) >= minimum and model.get("values"):
+                return model
+        self.fail(f"facts bundle has no model with at least {minimum} efforts and values")
+
+    def _mutate_unsorted_efforts_and_bad_value_id(self, facts: dict) -> dict:
+        bad = copy.deepcopy(facts)
+        target = self._facts_model_with_efforts(bad)
+        efforts = list(target["efforts"])
+        target["efforts"] = list(reversed(efforts))
+        self.assertNotEqual(target["efforts"], efforts)
+        key = f"{target['vendorId']}/{target['model']}"
+        target["values"][0]["id"] = f"{key}/wrongCode"
+        return bad
+
     def test_check_facts_catches_unsorted_efforts_and_bad_value_id(self) -> None:
-        bad = copy.deepcopy(self.facts)
-        for m in bad["models"]:
-            if m["model"] == "claude-opus-5-5":
-                m["efforts"] = ["high", "low"]
-                m["values"][0]["id"] = "claude/claude-opus-5-5/wrongCode"
-        errors, _ = validate.check_facts(bad)
+        errors, _ = validate.check_facts(self._mutate_unsorted_efforts_and_bad_value_id(self.facts))
+        self.assertTrue(any("not ordered low-to-high" in e for e in errors))
+        self.assertTrue(any("does not match" in e for e in errors))
+
+    def test_check_facts_negative_cases_survive_model_id_rotation(self) -> None:
+        rotated = copy.deepcopy(self.facts)
+        for model in rotated["models"]:
+            old = model["model"]
+            model["model"] = f"{old}-rotated"
+            for value in model["values"]:
+                value["id"] = value["id"].replace(f"/{old}/", f"/{old}-rotated/", 1)
+        errors, _ = validate.check_facts(self._mutate_unsorted_efforts_and_bad_value_id(rotated))
         self.assertTrue(any("not ordered low-to-high" in e for e in errors))
         self.assertTrue(any("does not match" in e for e in errors))
 
     def test_check_tiers_catches_effort_mismatch_and_community_only(self) -> None:
         _, fact_efforts = validate.check_facts(self.facts)
         bad = copy.deepcopy(self.tiers)
-        bad["entries"][0]["effort"] = "high"  # alibaba/qwen3.8-max has efforts=[]
-        bad["entries"][1]["evidence"] = [
+        empty_effort_idx = next(
+            i for i, entry in enumerate(bad["entries"]) if not fact_efforts.get(entry["key"])
+        )
+        other = [i for i in range(len(bad["entries"])) if i != empty_effort_idx]
+        self.assertGreaterEqual(len(other), 2)
+        bad["entries"][empty_effort_idx]["effort"] = "high"
+        bad["entries"][other[0]]["evidence"] = [
             {
                 "kind": "community",
                 "source": "https://x.com/example/status/1",
                 "checkedAt": "2026-11-07",
             }
         ]
-        del bad["entries"][2]["rank"]["simpleCoding"]
+        del bad["entries"][other[1]]["rank"]["simpleCoding"]
         errors = validate.check_tiers(bad, fact_efforts, self.facts["date"])
         self.assertTrue(any("effort must be 'default'" in e for e in errors))
         self.assertTrue(any("only community evidence" in e for e in errors))
@@ -206,6 +233,54 @@ class FetchVendorFactsTests(unittest.TestCase):
         self.assertEqual(zvals["contextTokens"], 1000000)
         self.assertEqual(zvals["maxOutputTokens"], 128000)
         self.assertEqual(zvals["inputPricePerMTok"], 1.4)
+
+    def test_parse_google_current_and_legacy_markdown_layouts(self) -> None:
+        slug = fetch_vf.GOOGLE_TRACKED_SLUGS[0]
+        pricing_md = (
+            f"## Example Flash {{#{slug}}}\n"
+            f"`{slug}`\n"
+            "<table><tr><th>Feature</th><th>Free</th><th>Paid</th></tr>"
+            "<tr><th>Input price</th><td>Free</td>"
+            "<td>$0.75 through 2026; $1.50 starting 2027</td></tr>"
+            "<tr><td>Output price (including thinking tokens)</td><td>Free</td>"
+            "<td>$3.75 through 2026; $7.50 starting 2027</td></tr>"
+            "<tr><td>Context caching price</td><td>Free</td>"
+            "<td>$0.075 through 2026; $0.15 starting 2027</td></tr></table>\n"
+        )
+        model_md = (
+            "# Example Flash\n"
+            "<table><tr><td>Supported data types</td><td>**Inputs**\n"
+            "Text, Image, Video, Audio, and PDF</td></tr>"
+            "<tr><td>Token limits</td><td>**Input token limit**\n"
+            "1,048,576\n**Output token limit**\n65,536</td></tr></table>"
+        )
+        models = fetch_vf.parse_google_docs(pricing_md, {slug: model_md}, "2026-12-15")
+        self.assertEqual(len(models), 1)
+        values = {v["code"]: (v["number"], v["text"]) for v in models[0]["values"]}
+        self.assertEqual(models[0]["name"], "Example Flash")
+        self.assertEqual(values["contextTokens"], (1048576, None))
+        self.assertEqual(values["maxOutputTokens"], (65536, None))
+        self.assertEqual(values["inputKinds"], (None, "text,image,video,audio,pdf"))
+        self.assertEqual(values["inputPricePerMTok"], (0.75, None))
+        self.assertEqual(values["outputPricePerMTok"], (3.75, None))
+        self.assertEqual(values["cachedReadPricePerMTok"], (0.075, None))
+
+        legacy_pricing = (
+            f'## Example Flash{{% data-attr="x" id="{slug}" %}}\n'
+            "* Input price\n* Free\n* $0.75\n"
+            "* Output price\n* Free\n* $3.75\n"
+            "* Context caching price\n* Free\n* $0.075\n"
+        )
+        legacy_models = fetch_vf.parse_google_docs(
+            legacy_pricing, {slug: model_md}, "2026-12-15"
+        )
+        self.assertEqual(len(legacy_models), 1)
+        legacy_prices = {v["code"]: v["number"] for v in legacy_models[0]["values"]}
+        self.assertEqual(legacy_prices["inputPricePerMTok"], 0.75)
+        self.assertEqual(legacy_prices["outputPricePerMTok"], 3.75)
+        self.assertEqual(legacy_prices["cachedReadPricePerMTok"], 0.075)
+        self.assertIn(fetch_vf.GOOGLE_MODELS_LEGACY_URL, fetch_vf.MANAGED_SOURCES)
+        self.assertIn(fetch_vf.GOOGLE_PRICING_LEGACY_URL, fetch_vf.MANAGED_SOURCES)
 
 
 class FetchArtificialAnalysisTests(unittest.TestCase):
@@ -917,6 +992,19 @@ class RefreshAlertScriptTests(unittest.TestCase):
         close = [c for c in calls if c[:2] == ["issue", "close"]]
         self.assertEqual(len(close), 1)
         self.assertEqual(close[0][2], "7")
+
+    def test_healthy_run_closes_every_open_alert(self) -> None:
+        self._healthy()
+        calls, _, _ = self._run(FAKE_GH_OPEN_ISSUE="7\n8")
+        close = [c for c in calls if c[:2] == ["issue", "close"]]
+        self.assertEqual([c[2] for c in close], ["7", "8"])
+
+    def test_degraded_run_closes_duplicate_alerts(self) -> None:
+        self._degraded()
+        calls, _, _ = self._run(FAKE_GH_OPEN_ISSUE="7\n8")
+        close = [c for c in calls if c[:2] == ["issue", "close"]]
+        self.assertEqual([c[2] for c in close], ["8"])
+        self.assertNotIn("issue create", self._verbs(calls))
 
     def test_degraded_source_opens_labelled_alert(self) -> None:
         self._degraded()

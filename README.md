@@ -71,13 +71,16 @@ Three layers exist across the ecosystem; this repo owns the first two:
        is closed automatically once the shift disappears or gets confirmed.
      - `mode=direct` commits everything to `main`; `mode=pr` puts everything
        in the review PR.
+     - When a later refresh no longer needs the review, the workflow closes
+       the `refresh/model-data` PR and deletes a leftover review branch.
 - **Source failures never stop the refresh.** Every fetch retries transient
   errors (5xx/429/timeouts) with backoff. If one vendor page or leaderboard
   still fails, or parses to zero rows, its previous values and evidence are
   kept (with their old `checkedAt`) and every healthy source still refreshes.
 - **Never fails silently.** A failed step, a degraded source, or a PR that
   cannot be opened creates (or updates) one issue labelled `refresh-alert`.
-  The next fully healthy run closes it automatically.
+  Extra open alert issues are closed as duplicates. The next fully healthy
+  run closes every remaining refresh-alert issue automatically.
 - **CI on bot commits.** Pushes and PRs made with `GITHUB_TOKEN` do not trigger
   `push`/`pull_request` workflows, so the refresh explicitly dispatches
   `validate.yml` for the commits and PRs it creates.

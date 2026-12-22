@@ -218,6 +218,11 @@ jobs:
             gh pr close "$PR_BRANCH" --delete-branch \
               --comment "Superseded by ${RUN_URL}: the gated tier change is no longer present (or was applied directly), so ${BASE_BRANCH} is already up to date."
           fi
+          # A closed review PR can leave the branch behind if delete-branch failed.
+          open=$(gh pr list --head "$PR_BRANCH" --state open --json number --jq 'length')
+          if [ "${open:-0}" = "0" ] && git ls-remote --exit-code --heads origin "$PR_BRANCH" >/dev/null 2>&1; then
+            git push origin --delete "$PR_BRANCH" || echo "::warning::could not delete leftover ${PR_BRANCH}"
+          fi
 
       - name: Prepare review PR contents
         if: steps.gate.outputs.target == 'pr' || steps.gate.outputs.target == 'split'

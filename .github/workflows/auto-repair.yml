@@ -165,9 +165,18 @@ jobs:
           elif [ -z "$TARGETS" ] || [ "$TARGETS" = "[]" ]; then
             status=not-reproduced
           elif [ "$FORCE" != "true" ]; then
-            open=$(gh pr list --head "$BRANCH" --state open --json number --jq 'length')
+            open_json=$(gh pr list --head "$BRANCH" --state open --json number,mergeable,mergeStateStatus)
+            open=$(printf '%s' "$open_json" | jq 'length')
             if [ "${open:-0}" != "0" ]; then
-              status=already-proposed
+              # A still-open proposal blocks a duplicate PR, unless it can no
+              # longer merge (docs or main moved on) and a fresh repair is needed.
+              conflicted=$(printf '%s' "$open_json" | jq '[.[] | select(.mergeable == "CONFLICTING" or .mergeStateStatus == "DIRTY")] | length')
+              if [ "${conflicted:-0}" != "0" ]; then
+                echo "Open auto-repair PR on $BRANCH conflicts with $BASE_BRANCH; retrying."
+                status=run
+              else
+                status=already-proposed
+              fi
             elif [ -n "$ALERT_ISSUE" ] && gh issue view "$ALERT_ISSUE" --json comments \
                 --jq '.comments[].body' | grep -q "auto-repair-fp:${FP}"; then
               status=already-attempted
@@ -245,7 +254,6 @@ jobs:
           github_token: ${{ github.token }} # read-only job token, not the Claude App token
           prompt: ${{ steps.prompt.outputs.text }}
           claude_args: |
-            --model claude-opus-5-5
             --max-turns 80
             --allowedTools "Read,Edit,MultiEdit,Glob,Grep,Bash(python3:*),Bash(python:*)"
             --json-schema '{"type":"object","properties":{"fixed":{"type":"boolean"},"root_cause":{"type":"string"},"changes":{"type":"string"}},"required":["fixed","root_cause","changes"]}'
