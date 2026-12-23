@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "models": [
   {
    "vendorId": "alibaba",
@@ -1725,6 +1725,62 @@
    ]
   },
   {
+   "vendorId": "moonshotai",
+   "model": "kimi-k3.2-flash",
+   "name": "Kimi K3.2 Flash",
+   "efforts": [],
+   "values": [
+    {
+     "id": "moonshotai/kimi-k3.2-flash/cachedReadPricePerMTok",
+     "code": "cachedReadPricePerMTok",
+     "number": 0.006,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-23"
+    },
+    {
+     "id": "moonshotai/kimi-k3.2-flash/inputPricePerMTok",
+     "code": "inputPricePerMTok",
+     "number": 0.3,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-23"
+    },
+    {
+     "id": "moonshotai/kimi-k3.2-flash/monthlyLimitUSD/go",
+     "code": "monthlyLimitUSD",
+     "number": 15,
+     "text": "go",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-23"
+    },
+    {
+     "id": "moonshotai/kimi-k3.2-flash/monthlyLimitUSD/go-plus",
+     "code": "monthlyLimitUSD",
+     "number": 60,
+     "text": "go-plus",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-23"
+    },
+    {
+     "id": "moonshotai/kimi-k3.2-flash/monthlyLimitUSD/go-teams",
+     "code": "monthlyLimitUSD",
+     "number": 20,
+     "text": "go-teams",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-23"
+    },
+    {
+     "id": "moonshotai/kimi-k3.2-flash/outputPricePerMTok",
+     "code": "outputPricePerMTok",
+     "number": 1.2,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-23"
+    }
+   ]
+  },
+  {
    "vendorId": "openai",
    "model": "gpt-5.6-luna",
    "name": "GPT-5.6 Luna",
@@ -1823,14 +1879,6 @@
      "text": "medium",
      "source": "https://developers.openai.com/api/docs/models",
      "checkedAt": "2026-11-07"
-    },
-    {
-     "id": "openai/gpt-6-luna/inputKinds",
-     "code": "inputKinds",
-     "number": null,
-     "text": "text,image",
-     "source": "https://developers.openai.com/api/docs/models",
-     "checkedAt": "2026-11-02"
     },
     {
      "id": "openai/gpt-6-luna/inputPricePerMTok",
@@ -1976,14 +2024,6 @@
      "checkedAt": "2026-11-07"
     },
     {
-     "id": "openai/gpt-6.1-terra/inputKinds",
-     "code": "inputKinds",
-     "number": null,
-     "text": "text,image",
-     "source": "https://developers.openai.com/api/docs/models",
-     "checkedAt": "2026-11-02"
-    },
-    {
      "id": "openai/gpt-6.1-terra/inputPricePerMTok",
      "code": "inputPricePerMTok",
      "number": 1,
@@ -2028,14 +2068,6 @@
      "code": "contextTokens",
      "number": 1050000,
      "text": null,
-     "source": "https://developers.openai.com/api/docs/models",
-     "checkedAt": "2026-11-18"
-    },
-    {
-     "id": "openai/gpt-6.2-sol/inputKinds",
-     "code": "inputKinds",
-     "number": null,
-     "text": "text,image",
      "source": "https://developers.openai.com/api/docs/models",
      "checkedAt": "2026-11-18"
     },
