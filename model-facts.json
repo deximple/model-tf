@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "models": [
   {
    "vendorId": "alibaba",
@@ -2307,33 +2307,113 @@
   },
   {
    "vendorId": "opencode",
-   "model": "subq-savant-1.4-free",
-   "name": "SubQ Savant 1.4 Free",
+   "model": "subq-savant-1.4",
+   "name": "SubQ Savant 1.4",
    "efforts": [],
    "values": [
     {
-     "id": "opencode/subq-savant-1.4-free/cachedReadPricePerMTok",
+     "id": "opencode/subq-savant-1.4/cachedReadPricePerMTok",
      "code": "cachedReadPricePerMTok",
-     "number": 0,
+     "number": 0.01,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-24"
     },
     {
-     "id": "opencode/subq-savant-1.4-free/inputPricePerMTok",
+     "id": "opencode/subq-savant-1.4/inputPricePerMTok",
      "code": "inputPricePerMTok",
-     "number": 0,
+     "number": 0.1,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-24"
     },
     {
-     "id": "opencode/subq-savant-1.4-free/outputPricePerMTok",
+     "id": "opencode/subq-savant-1.4/monthlyLimitUSD/go",
+     "code": "monthlyLimitUSD",
+     "number": 30,
+     "text": "go",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-24"
+    },
+    {
+     "id": "opencode/subq-savant-1.4/monthlyLimitUSD/go-plus",
+     "code": "monthlyLimitUSD",
+     "number": 120,
+     "text": "go-plus",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-24"
+    },
+    {
+     "id": "opencode/subq-savant-1.4/monthlyLimitUSD/go-teams",
+     "code": "monthlyLimitUSD",
+     "number": 35,
+     "text": "go-teams",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-24"
+    },
+    {
+     "id": "opencode/subq-savant-1.4/outputPricePerMTok",
      "code": "outputPricePerMTok",
-     "number": 0,
+     "number": 0.5,
      "text": null,
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-06"
+     "checkedAt": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "vendorId": "opencode",
+   "model": "subq-savant-1.5",
+   "name": "SubQ Savant 1.5",
+   "efforts": [],
+   "values": [
+    {
+     "id": "opencode/subq-savant-1.5/cachedReadPricePerMTok",
+     "code": "cachedReadPricePerMTok",
+     "number": 0.01,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-24"
+    },
+    {
+     "id": "opencode/subq-savant-1.5/inputPricePerMTok",
+     "code": "inputPricePerMTok",
+     "number": 0.1,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-24"
+    },
+    {
+     "id": "opencode/subq-savant-1.5/monthlyLimitUSD/go",
+     "code": "monthlyLimitUSD",
+     "number": 30,
+     "text": "go",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-24"
+    },
+    {
+     "id": "opencode/subq-savant-1.5/monthlyLimitUSD/go-plus",
+     "code": "monthlyLimitUSD",
+     "number": 120,
+     "text": "go-plus",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-24"
+    },
+    {
+     "id": "opencode/subq-savant-1.5/monthlyLimitUSD/go-teams",
+     "code": "monthlyLimitUSD",
+     "number": 35,
+     "text": "go-teams",
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-24"
+    },
+    {
+     "id": "opencode/subq-savant-1.5/outputPricePerMTok",
+     "code": "outputPricePerMTok",
+     "number": 0.5,
+     "text": null,
+     "source": "https://opencode.ai/inference/go/v1/models",
+     "checkedAt": "2026-12-24"
     }
    ]
   },
