@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "models": [
   {
    "vendorId": "alibaba",
@@ -2580,7 +2580,7 @@
   {
    "vendorId": "tencent",
    "model": "hy4-flash",
-   "name": "Hy4 flash",
+   "name": "Hy4.1 flash",
    "efforts": [],
    "values": [
     {
