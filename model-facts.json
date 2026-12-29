@@ -1,6 +1,6 @@
 {
  "version": 1,
- "date": "2026-12-25",
+ "date": "2026-12-29",
  "models": [
   {
    "vendorId": "alibaba",
@@ -2330,26 +2330,26 @@
     {
      "id": "opencode/subq-savant-1.4/monthlyLimitUSD/go",
      "code": "monthlyLimitUSD",
-     "number": 30,
+     "number": 60,
      "text": "go",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-24"
+     "checkedAt": "2026-12-29"
     },
     {
      "id": "opencode/subq-savant-1.4/monthlyLimitUSD/go-plus",
      "code": "monthlyLimitUSD",
-     "number": 120,
+     "number": 240,
      "text": "go-plus",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-24"
+     "checkedAt": "2026-12-29"
     },
     {
      "id": "opencode/subq-savant-1.4/monthlyLimitUSD/go-teams",
      "code": "monthlyLimitUSD",
-     "number": 35,
+     "number": 65,
      "text": "go-teams",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-24"
+     "checkedAt": "2026-12-29"
     },
     {
      "id": "opencode/subq-savant-1.4/outputPricePerMTok",
@@ -2386,26 +2386,26 @@
     {
      "id": "opencode/subq-savant-1.5/monthlyLimitUSD/go",
      "code": "monthlyLimitUSD",
-     "number": 30,
+     "number": 60,
      "text": "go",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-24"
+     "checkedAt": "2026-12-29"
     },
     {
      "id": "opencode/subq-savant-1.5/monthlyLimitUSD/go-plus",
      "code": "monthlyLimitUSD",
-     "number": 120,
+     "number": 240,
      "text": "go-plus",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-24"
+     "checkedAt": "2026-12-29"
     },
     {
      "id": "opencode/subq-savant-1.5/monthlyLimitUSD/go-teams",
      "code": "monthlyLimitUSD",
-     "number": 35,
+     "number": 65,
      "text": "go-teams",
      "source": "https://opencode.ai/inference/go/v1/models",
-     "checkedAt": "2026-12-24"
+     "checkedAt": "2026-12-29"
     },
     {
      "id": "opencode/subq-savant-1.5/outputPricePerMTok",
