@@ -53,6 +53,7 @@ CLAUDE_OVERVIEW_MD_URL = "https://platform.claude.com/docs/en/models/overview.md
 CLAUDE_EFFORT_URL = "https://platform.claude.com/docs/en/build-with-claude/effort"
 CLAUDE_EFFORT_MD_URL = "https://platform.claude.com/docs/en/build-with-claude/effort.md"
 OPENAI_MODELS_URL = "https://developers.openai.com/api/docs/models"
+OPENAI_MODELS_MD_URL = "https://developers.openai.com/api/docs/models.md"
 CHATGPT_MODELS_URL = "https://learn.chatgpt.com/docs/models"
 GOOGLE_MODELS_URL = "https://aistudio.google.com/docs/models"
 GOOGLE_MODELS_LEGACY_URL = "https://ai.google.dev/gemini-api/docs/models"
@@ -72,6 +73,7 @@ MANAGED_SOURCES = {
     CLAUDE_OVERVIEW_URL,
     CLAUDE_EFFORT_URL,
     OPENAI_MODELS_URL,
+    OPENAI_MODELS_MD_URL,
     CHATGPT_MODELS_URL,
     GOOGLE_MODELS_URL,
     GOOGLE_MODELS_LEGACY_URL,
@@ -413,12 +415,27 @@ def parse_claude_docs(overview_md: str, effort_md: str, today: str) -> list[dict
 
 
 def discover_openai_flagship_slugs(index_html: str) -> list[str]:
-    cutoff = index_html.find("gpt-6-cyber")
-    region = index_html[: cutoff if cutoff != -1 else len(index_html)]
+    markdown_section = re.search(
+        r"^## (?:Featured|Flagship) models\s*$([\s\S]*?)(?=^## |\Z)",
+        index_html,
+        re.MULTILINE,
+    )
+    if markdown_section:
+        candidates = re.findall(
+            r"\[[^\]]+\]\(/api/docs/models/(gpt-[a-z0-9.-]+)(?:\.md)?(?:#[^)]*)?\)",
+            markdown_section.group(1),
+        )
+    else:
+        cutoff = index_html.find("gpt-6-cyber")
+        region = index_html[: cutoff if cutoff != -1 else len(index_html)]
+        candidates = re.findall(
+            r'href="/api/docs/models/(gpt-[a-z0-9.-]+)(?:\.md)?"', region
+        )
+
     slugs: list[str] = []
     excluded = ("cyber", "image", "realtime", "live", "transcribe", "audio", "tts")
-    for m in re.finditer(r'href="/api/docs/models/(gpt-[a-z0-9.-]+)"', region):
-        slug = m.group(1)
+    for slug in candidates:
+        slug = slug.removesuffix(".md")
         if slug not in slugs and not any(tok in slug for tok in excluded):
             slugs.append(slug)
     return slugs
@@ -1197,7 +1214,7 @@ def collect_claude(today: str) -> list[dict[str, Any]]:
 
 
 def collect_openai(today: str) -> list[dict[str, Any]]:
-    oai_index = fetch_url(OPENAI_MODELS_URL)
+    oai_index = fetch_url(OPENAI_MODELS_MD_URL)
     codex_ctx = parse_chatgpt_codex_contexts(fetch_url(CHATGPT_MODELS_URL))
     oai_slugs = discover_openai_flagship_slugs(oai_index)
     if not oai_slugs:
@@ -1234,7 +1251,11 @@ def collect_opencode_go(today: str) -> list[dict[str, Any]]:
 # (label, current and legacy source URLs, collector) in merge priority order.
 VENDOR_COLLECTORS: list[tuple[str, set[str], Callable[[str], list[dict[str, Any]]]]] = [
     ("claude", {CLAUDE_OVERVIEW_URL, CLAUDE_EFFORT_URL}, collect_claude),
-    ("openai", {OPENAI_MODELS_URL, CHATGPT_MODELS_URL}, collect_openai),
+    (
+        "openai",
+        {OPENAI_MODELS_URL, OPENAI_MODELS_MD_URL, CHATGPT_MODELS_URL},
+        collect_openai,
+    ),
     (
         "google",
         {

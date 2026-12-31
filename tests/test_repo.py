@@ -117,6 +117,27 @@ class ValidateTests(unittest.TestCase):
 
 
 class FetchVendorFactsTests(unittest.TestCase):
+    def test_discover_openai_flagships_from_markdown_and_legacy_html(self) -> None:
+        markdown = (
+            "## Featured models\n"
+            "- [GPT-6.3 Astra](/api/docs/models/gpt-6.3-astra.md): flagship\n"
+            "- [GPT-6 Luna](/api/docs/models/gpt-6-luna.md): efficient\n"
+            "## Browse our full catalog of models\n"
+            "- [GPT-5.6 Cyber](/api/docs/models/gpt-5.6-cyber.md)\n"
+        )
+        self.assertEqual(
+            fetch_vf.discover_openai_flagship_slugs(markdown),
+            ["gpt-6.3-astra", "gpt-6-luna"],
+        )
+
+        legacy_html = (
+            '<a href="/api/docs/models/gpt-6-astra">GPT-6 Astra</a>'
+            '<a href="/api/docs/models/gpt-6-cyber">GPT-6 Cyber</a>'
+        )
+        self.assertEqual(
+            fetch_vf.discover_openai_flagship_slugs(legacy_html), ["gpt-6-astra"]
+        )
+
     def test_infer_maker_handles_known_and_prefix_models(self) -> None:
         self.assertEqual(fetch_vf.infer_maker("claude-opus-5-5"), "claude")
         self.assertEqual(fetch_vf.infer_maker("glm-5.9-future"), "zhipuai")
