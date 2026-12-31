@@ -1,7 +1,7 @@
 {
  "version": 1,
- "date": "2026-12-29",
- "factsDate": "2026-12-29",
+ "date": "2026-12-31",
+ "factsDate": "2026-12-31",
  "axis": [
   "simpleCoding",
   "reasoning"
@@ -44,6 +44,12 @@
      "source": "https://www.tbench.ai/leaderboard",
      "checkedAt": "2026-12-25",
      "note": "Terminal-Bench accuracy 45.15% (mini-swe-agent)"
+    },
+    {
+     "kind": "benchmark",
+     "source": "https://www.vals.ai/benchmarks/vals_index",
+     "checkedAt": "2026-12-31",
+     "note": "Vals AI Index 62.5%"
     }
    ]
   },
